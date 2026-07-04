@@ -4,8 +4,10 @@
 orchestration with Codex as the foreman and parallel Codex sessions as the crews. The
 creative counterpart to [swarm-dispatch](https://github.com/FuFicFac/swarm-dispatch).
 
-> Using Claude Code instead? That's a separate repo:
-> **[creative-dispatch-cc-plugin](https://github.com/FuFicFac/creative-dispatch-cc-plugin)**.
+> Other harnesses, separate repos:
+> [creative-dispatch-cc-plugin](https://github.com/FuFicFac/creative-dispatch-cc-plugin) (Claude Code) ·
+> [creative-dispatch-hermes](https://github.com/FuFicFac/creative-dispatch-hermes) (Hermes) ·
+> [creative-dispatch-openclaw](https://github.com/FuFicFac/creative-dispatch-openclaw) (OpenClaw)
 
 ```
 premise → outline → draft → continuity → editorial → tighten → publish
